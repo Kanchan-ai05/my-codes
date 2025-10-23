@@ -1,0 +1,15 @@
+db.cars.find(
+{
+  $and:[
+    {fuel_type:"Diesel"},
+    {engine.type:"Turbocharged"}
+  ]
+})
+db.cars.aggregate([
+  {$match:{
+    maker:"Hyundai"
+
+  }}
+  
+]
+})
